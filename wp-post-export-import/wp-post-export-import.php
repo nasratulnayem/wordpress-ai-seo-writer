@@ -569,3 +569,5 @@ class WP_Post_Export_Import {
 }
 
 new WP_Post_Export_Import();
+
+// Ensure construct option string is trimmed before lookup
