@@ -159,3 +159,5 @@ Note: the built-in default prompt in `app.py` is brand-specific. Replace it in S
 
 ## Safety
 - The app updates posts directly. Use a staging site for testing.
+
+<!-- Reference note for README and options behavior -->
